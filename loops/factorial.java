@@ -1,3 +1,6 @@
+
+import java.util.Scanner;
+
 class Multiplication
 {
     public static void main(String[] args) {
@@ -7,5 +10,24 @@ class Multiplication
             mul=mul*i;
         }
         System.out.println(mul);
+    }
+}
+
+// factorial number
+class Factorial{
+    public static void main(String[] args) {
+        int num;
+        System.out.println("Enter a number: ");
+        Scanner sc=new Scanner(System.in);
+        num=sc.nextInt();
+        System.out.println("The factorial of "+num+"is"+factorialof(num));
+    }
+    static int factorialof(int n) {
+        int fact=1;
+        for (int i=1;i<=n;i++){
+            fact=fact*i;
+
+        }
+        return fact;
     }
 }
